@@ -8,7 +8,6 @@ public class LC1480 {
         for(int i = 0; i<nums.length;i++){
             sum = sum + nums[i];
             nums1[i]=sum;
-
         }
 
         return nums1;

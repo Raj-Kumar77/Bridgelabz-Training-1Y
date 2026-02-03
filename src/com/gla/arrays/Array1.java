@@ -14,9 +14,9 @@ public class Array1 {
 //        }
 
         int arr[] = {3, 5, 6, 1, 8};
-
+        int max = 0;
         for(int i=0;i<arr.length;i++){
-            System.out.print(arr[i]+" ");
+
         }
 
 
